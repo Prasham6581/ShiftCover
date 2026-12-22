@@ -4,11 +4,25 @@ A student has a Friday shift from 5 to 8 p.m. Who can cover it? This terminal ap
 
 This independent prototype uses one week of fictional data. It has no connection to a university scheduling system. The only languages are Python and SQL. SQLite comes with standard Python on most computers.
 
+Finding cover for shift 1:
+
+```text
+ID  Worker      Hours booked   Status
+3   Sam         2              Eligible
+2   Maya        4              Eligible
+4   Ari         0              In class
+7   Kai         2              Already working
+5   Jules       3              Missing training
+6   Noor        4              Over hour budget
+```
+
 ## Try it on a Mac
 
-Unzip the download. Open the ShiftCover folder in VS Code, then choose Terminal → New Terminal. Run the following with Python 3.9 or later.
+Open a terminal and run the following with Python 3.9 or later.
 
 ```sh
+git clone https://github.com/Prasham6581/ShiftCover.git
+cd ShiftCover
 python3 app.py
 ```
 
